@@ -1,0 +1,17 @@
+# Python & uv
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+
+# Secrets
+.env
+
+# Media & artifacts
+temp/
+output/
+assets/voice_sample.wav
+assets/voice_samples/*
+!assets/voice_samples/.gitkeep
